@@ -3,6 +3,11 @@
 一个用 C# WinForms + WebView2 做的桌面壳：把《云·终末地》官方网页版
 （https://endfield.hypergryph.com/cloud）装进一个没有浏览器菜单栏的窗口里。
 
+## 下载
+
+- 最新版 Releases：https://github.com/shiguizhai-yuzuha/cloud-endfield-shell/releases
+- 使用教程：[使用教程.md](使用教程.md)
+
 ## 特点
 
 - 用 Edge WebView2 内核，不是 Chrome，没有地址栏 / 菜单栏
