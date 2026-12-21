@@ -1,0 +1,7 @@
+﻿*.exe
+*.dll
+wv2-profile/
+*.ico
+settings.ini
+error.log
+*.old
